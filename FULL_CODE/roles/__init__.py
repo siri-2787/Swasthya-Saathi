@@ -1,0 +1,43 @@
+"""Role-scoped backend service layer enforcing PATIENT, ASHA, and ADMIN permissions."""
+
+from .role_services import (
+    ISSUE_CATEGORIES,
+    PROTOCOL_CATEGORIES,
+    admin_assign_worker,
+    admin_review_protocol,
+    admin_rollback_protocol,
+    asha_schedule_visit_from_issue,
+    asha_submit_protocol,
+    asha_update_issue,
+    get_admin_issues,
+    get_admin_summary,
+    get_asha_issues,
+    get_patient_issues,
+    get_permitted_households,
+    get_permitted_members,
+    get_permitted_visits,
+    get_village_workforce_analysis,
+    simplify_answer_for_patient,
+    submit_patient_issue,
+)
+
+__all__ = [
+    "ISSUE_CATEGORIES",
+    "PROTOCOL_CATEGORIES",
+    "admin_assign_worker",
+    "admin_review_protocol",
+    "admin_rollback_protocol",
+    "asha_schedule_visit_from_issue",
+    "asha_submit_protocol",
+    "asha_update_issue",
+    "get_admin_issues",
+    "get_admin_summary",
+    "get_asha_issues",
+    "get_patient_issues",
+    "get_permitted_households",
+    "get_permitted_members",
+    "get_permitted_visits",
+    "get_village_workforce_analysis",
+    "simplify_answer_for_patient",
+    "submit_patient_issue",
+]

@@ -1,0 +1,16 @@
+data/
+models/
+FULL_CODE/models/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+H5_Frontline_Health_Worker_Companion/
+submission_dev/

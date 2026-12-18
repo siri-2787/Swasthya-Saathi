@@ -1,0 +1,11 @@
+{
+  "model_names": [
+    "bm25-lexical-extractive-v1"
+  ],
+  "model_size_mb": 0.0,
+  "peak_ram_mb": 89.55,
+  "median_latency_ms_cpu": 5.58,
+  "offline": true,
+  "offline_speech_models_mb": 375.46,
+  "measurement_platform": "Windows CPU-only Python 3.13 (psutil RSS)"
+}

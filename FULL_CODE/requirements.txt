@@ -1,0 +1,19 @@
+# Core UI, Data & Footprint Profiling
+streamlit==1.45.1
+pandas==2.2.3
+numpy==2.1.3
+psutil==5.9.0
+
+# Offline Multilingual Speech-to-Text (Vosk: EN-IN, HI, TE)
+vosk==0.3.45
+
+# Offline Neural Text-to-Speech (Piper ONNX: HI, TE) + Windows SAPI5 (EN)
+piper-tts==1.9.2
+onnxruntime==1.32.0
+pywin32==308
+
+# Optional Opt-in Online Speech Fallback (only when offline model absent & user opts in)
+SpeechRecognition==3.18.0
+
+# Testing
+pytest==8.3.4
